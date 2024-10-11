@@ -9,6 +9,7 @@ Lastly, the NetworkX library is used to determine centrality scores for coauthor
 The second part of this project is the machine learning algorithm.  For this part I hard coded in Python a Random Trees algorithm.  The purpose of hard coding a Random Trees algorithm rather than using an off the shelf decision tree algorithm is to provide finite control over structure and hyperparameters, but also as a proof of concept.  The Random Forests algorithm underwent several rounds of hyperparameter tuning on the training data.  The best figures achieved were as follows: 
 
 Training accuracy: 96.58%
+
 Testing accuracy: 91.12%
 
 The algorithm was trained on training data provided by the partner company.  For obvious reasons, this list can't be provided in this repository, but this can be replicated by using an existing list of KOLs for a field along with a list pulled from the data mining code for the same field and using the data parsing tool.
